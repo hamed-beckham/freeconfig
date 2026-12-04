@@ -1,16 +1,16 @@
 {
-  "total": 25,
+  "total": 31,
   "countryLimit": 20,
   "countries": [
     {
       "country": "The Netherlands",
       "code": "NL",
-      "count": 9
+      "count": 12
     },
     {
       "country": "United States",
       "code": "US",
-      "count": 8
+      "count": 7
     },
     {
       "country": "Germany",
@@ -18,18 +18,33 @@
       "count": 4
     },
     {
-      "country": "Singapore",
-      "code": "SG",
-      "count": 2
-    },
-    {
       "country": "Finland",
       "code": "FI",
-      "count": 1
+      "count": 2
     },
     {
       "country": "Poland",
       "code": "PL",
+      "count": 2
+    },
+    {
+      "country": "France",
+      "code": "FR",
+      "count": 1
+    },
+    {
+      "country": "Japan",
+      "code": "JP",
+      "count": 1
+    },
+    {
+      "country": "Singapore",
+      "code": "SG",
+      "count": 1
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
       "count": 1
     }
   ]
