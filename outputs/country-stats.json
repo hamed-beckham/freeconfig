@@ -5,17 +5,17 @@
     {
       "country": "The Netherlands",
       "code": "NL",
-      "count": 15
+      "count": 11
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "count": 9
     },
     {
       "country": "United States",
       "code": "US",
       "count": 8
-    },
-    {
-      "country": "Germany",
-      "code": "DE",
-      "count": 6
     },
     {
       "country": "Spain",
@@ -28,24 +28,29 @@
       "count": 2
     },
     {
+      "country": "Poland",
+      "code": "PL",
+      "count": 2
+    },
+    {
+      "country": "Singapore",
+      "code": "SG",
+      "count": 2
+    },
+    {
+      "country": "Switzerland",
+      "code": "CH",
+      "count": 2
+    },
+    {
       "country": "Austria",
       "code": "AT",
-      "count": 2
+      "count": 1
     },
     {
       "country": "Canada",
       "code": "CA",
-      "count": 2
-    },
-    {
-      "country": "France",
-      "code": "FR",
-      "count": 2
-    },
-    {
-      "country": "Poland",
-      "code": "PL",
-      "count": 2
+      "count": 1
     },
     {
       "country": "Croatia",
@@ -63,6 +68,16 @@
       "count": 1
     },
     {
+      "country": "France",
+      "code": "FR",
+      "count": 1
+    },
+    {
+      "country": "Hong Kong",
+      "code": "HK",
+      "count": 1
+    },
+    {
       "country": "Italy",
       "code": "IT",
       "count": 1
@@ -73,13 +88,8 @@
       "count": 1
     },
     {
-      "country": "Singapore",
-      "code": "SG",
-      "count": 1
-    },
-    {
-      "country": "Switzerland",
-      "code": "CH",
+      "country": "South Korea",
+      "code": "KR",
       "count": 1
     },
     {
