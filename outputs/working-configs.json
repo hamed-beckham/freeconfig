@@ -1,28 +1,8 @@
 [
   {
     "remark": "server1",
-    "link": "vless://327b1113-049e-4256-8d72-8815643dbb65@148.135.86.162:10000?security=reality&encryption=none&pbk=DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=a1b2c3d4#United%20States%20%F0%9F%87%BA%F0%9F%87%B8",
-    "ping": "120ms",
-    "ip": "148.135.86.162",
-    "country": "United States",
-    "countryCode": "US",
-    "city": "Los Angeles",
-    "ISP": "Multacom Corporation"
-  },
-  {
-    "remark": "server2",
-    "link": "vless://18805ff3-b420-45de-af18-93be14024ae8@47.251.25.74:443?security=reality&encryption=none&pbk=H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.amazon.com#United%20States%20%F0%9F%87%BA%F0%9F%87%B8",
-    "ping": "124ms",
-    "ip": "47.251.25.74",
-    "country": "United States",
-    "countryCode": "US",
-    "city": "Santa Clara",
-    "ISP": "Alibaba Cloud LLC"
-  },
-  {
-    "remark": "server3",
     "link": "vless://07a4351f-f5c8-4739-b70a-f76c08c9c9a0@38.145.220.193:443?security=reality&encryption=none&pbk=vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=446efed1ff571486#United%20States%20%F0%9F%87%BA%F0%9F%87%B8",
-    "ping": "127ms",
+    "ping": "70ms",
     "ip": "38.145.220.193",
     "country": "United States",
     "countryCode": "US",
@@ -30,9 +10,19 @@
     "ISP": "Enzu Inc"
   },
   {
-    "remark": "server4",
+    "remark": "server2",
+    "link": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@135.148.42.13:8388#United%20States%20%F0%9F%87%BA%F0%9F%87%B8",
+    "ping": "199ms",
+    "ip": "135.148.42.13",
+    "country": "United States",
+    "countryCode": "US",
+    "city": "Reston",
+    "ISP": "OVH SAS"
+  },
+  {
+    "remark": "server3",
     "link": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@200.102.179.179:8388#United%20States%20%F0%9F%87%BA%F0%9F%87%B8",
-    "ping": "274ms",
+    "ping": "213ms",
     "ip": "200.102.179.179",
     "country": "United States",
     "countryCode": "US",
@@ -40,29 +30,9 @@
     "ISP": "Wedeploy SAS"
   },
   {
-    "remark": "server5",
-    "link": "ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.246.108:8881#United%20States%20%F0%9F%87%BA%F0%9F%87%B8",
-    "ping": "280ms",
-    "ip": "15.204.246.108",
-    "country": "United States",
-    "countryCode": "US",
-    "city": "Reston",
-    "ISP": "OVH SAS"
-  },
-  {
-    "remark": "server6",
-    "link": "ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445?type=tcp&headerType=none#Canada%20%F0%9F%87%A8%F0%9F%87%A6",
-    "ping": "297ms",
-    "ip": "51.222.12.127",
-    "country": "Canada",
-    "countryCode": "CA",
-    "city": "Beauharnois",
-    "ISP": "OVH SAS"
-  },
-  {
-    "remark": "server7",
+    "remark": "server4",
     "link": "vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&security=reality&sni=www.cloudflare.com&type=tcp#United%20States%20%F0%9F%87%BA%F0%9F%87%B8",
-    "ping": "377ms",
+    "ping": "230ms",
     "ip": "47.253.226.114",
     "country": "United States",
     "countryCode": "US",
@@ -70,9 +40,39 @@
     "ISP": "Alibaba Cloud LLC"
   },
   {
+    "remark": "server5",
+    "link": "vless://14c80e0e-f7ce-4991-94fc-99a1db4a9b1e@159.89.87.21:28190?encryption=none&flow=xtls-rprx-vision&security=reality&sni=aws.amazon.com&fp=chrome&pbk=ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno&type=tcp&headerType=none&host=#United%20States%20%F0%9F%87%BA%F0%9F%87%B8",
+    "ping": "243ms",
+    "ip": "159.89.87.21",
+    "country": "United States",
+    "countryCode": "US",
+    "city": "North Bergen",
+    "ISP": "DigitalOcean, LLC"
+  },
+  {
+    "remark": "server6",
+    "link": "vless://1b4b11d5-4c2d-4533-9a55-636757cdee94@195.211.98.43:443?security=reality&encryption=none&pbk=xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=9c56fddf237e8eaf#United%20States%20%F0%9F%87%BA%F0%9F%87%B8",
+    "ping": "254ms",
+    "ip": "2a12:6fc1::2d9",
+    "country": "United States",
+    "countryCode": "US",
+    "city": "Chicago",
+    "ISP": "Route 95 LLC"
+  },
+  {
+    "remark": "server7",
+    "link": "ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.246.108:8881#United%20States%20%F0%9F%87%BA%F0%9F%87%B8",
+    "ping": "254ms",
+    "ip": "15.204.246.108",
+    "country": "United States",
+    "countryCode": "US",
+    "city": "Reston",
+    "ISP": "OVH SAS"
+  },
+  {
     "remark": "server8",
     "link": "ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.244:443?#United%20States%20%F0%9F%87%BA%F0%9F%87%B8",
-    "ping": "397ms",
+    "ping": "286ms",
     "ip": "15.204.247.244",
     "country": "United States",
     "countryCode": "US",
@@ -81,8 +81,98 @@
   },
   {
     "remark": "server9",
+    "link": "ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445?type=tcp&headerType=none#Canada%20%F0%9F%87%A8%F0%9F%87%A6",
+    "ping": "354ms",
+    "ip": "51.222.12.127",
+    "country": "Canada",
+    "countryCode": "CA",
+    "city": "Beauharnois",
+    "ISP": "OVH SAS"
+  },
+  {
+    "remark": "server10",
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.155.131.99:19999#The%20Netherlands%20%F0%9F%87%B3%F0%9F%87%B1",
+    "ping": "403ms",
+    "ip": "159.253.3.96",
+    "country": "The Netherlands",
+    "countryCode": "NL",
+    "city": "Amsterdam",
+    "ISP": "GTHost"
+  },
+  {
+    "remark": "server11",
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.155.131.135:19999#The%20Netherlands%20%F0%9F%87%B3%F0%9F%87%B1",
+    "ping": "406ms",
+    "ip": "159.253.3.132",
+    "country": "The Netherlands",
+    "countryCode": "NL",
+    "city": "Amsterdam",
+    "ISP": "GTHost"
+  },
+  {
+    "remark": "server12",
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@87.83.235.9:19999#Egypt%20%F0%9F%87%AA%F0%9F%87%AC",
+    "ping": "408ms",
+    "ip": "87.83.235.133",
+    "country": "Egypt",
+    "countryCode": "EG",
+    "city": "Cairo",
+    "ISP": "GSL Networks Pty LTD"
+  },
+  {
+    "remark": "server13",
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.211:19999#The%20Netherlands%20%F0%9F%87%B3%F0%9F%87%B1",
+    "ping": "411ms",
+    "ip": "89.222.112.211",
+    "country": "The Netherlands",
+    "countryCode": "NL",
+    "city": "Amsterdam",
+    "ISP": "Datacamp Limited"
+  },
+  {
+    "remark": "server14",
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.155.131.18:19999#The%20Netherlands%20%F0%9F%87%B3%F0%9F%87%B1",
+    "ping": "412ms",
+    "ip": "159.253.3.15",
+    "country": "The Netherlands",
+    "countryCode": "NL",
+    "city": "Amsterdam",
+    "ISP": "GTHost"
+  },
+  {
+    "remark": "server15",
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.208:19999#The%20Netherlands%20%F0%9F%87%B3%F0%9F%87%B1",
+    "ping": "412ms",
+    "ip": "89.222.112.208",
+    "country": "The Netherlands",
+    "countryCode": "NL",
+    "city": "Amsterdam",
+    "ISP": "Datacamp Limited"
+  },
+  {
+    "remark": "server16",
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.197:19999#The%20Netherlands%20%F0%9F%87%B3%F0%9F%87%B1",
+    "ping": "412ms",
+    "ip": "89.222.112.197",
+    "country": "The Netherlands",
+    "countryCode": "NL",
+    "city": "Amsterdam",
+    "ISP": "Datacamp Limited"
+  },
+  {
+    "remark": "server17",
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.210:19999#The%20Netherlands%20%F0%9F%87%B3%F0%9F%87%B1",
+    "ping": "413ms",
+    "ip": "89.222.112.210",
+    "country": "The Netherlands",
+    "countryCode": "NL",
+    "city": "Amsterdam",
+    "ISP": "Datacamp Limited"
+  },
+  {
+    "remark": "server18",
     "link": "ss://aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=@172.99.189.142:19999#France%20%F0%9F%87%AB%F0%9F%87%B7",
-    "ping": "472ms",
+    "ping": "421ms",
     "ip": "172.99.189.142",
     "country": "France",
     "countryCode": "FR",
@@ -90,19 +180,69 @@
     "ISP": "GTHost"
   },
   {
-    "remark": "server10",
-    "link": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.201:8080#United%20Kingdom%20%F0%9F%87%AC%F0%9F%87%A7",
-    "ping": "478ms",
-    "ip": "193.29.139.169",
+    "remark": "server19",
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@93.177.115.18:19999#Spain%20%F0%9F%87%AA%F0%9F%87%B8",
+    "ping": "426ms",
+    "ip": "193.178.115.15",
+    "country": "Spain",
+    "countryCode": "ES",
+    "city": "Valencia",
+    "ISP": "GTHost"
+  },
+  {
+    "remark": "server20",
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@93.177.115.81:19999#Spain%20%F0%9F%87%AA%F0%9F%87%B8",
+    "ping": "426ms",
+    "ip": "193.178.115.78",
+    "country": "Spain",
+    "countryCode": "ES",
+    "city": "Valencia",
+    "ISP": "GTHost"
+  },
+  {
+    "remark": "server21",
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.155.131.54:19999#The%20Netherlands%20%F0%9F%87%B3%F0%9F%87%B1",
+    "ping": "430ms",
+    "ip": "159.253.3.51",
     "country": "The Netherlands",
     "countryCode": "NL",
     "city": "Amsterdam",
-    "ISP": "Greenhost BV"
+    "ISP": "GTHost"
   },
   {
-    "remark": "server11",
+    "remark": "server22",
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.153.62.81:19999#United%20Kingdom%20%F0%9F%87%AC%F0%9F%87%A7",
+    "ping": "430ms",
+    "ip": "151.247.101.24",
+    "country": "Germany",
+    "countryCode": "DE",
+    "city": "Frankfurt am Main",
+    "ISP": "Datacamp Limited"
+  },
+  {
+    "remark": "server23",
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@93.177.115.45:19999#Spain%20%F0%9F%87%AA%F0%9F%87%B8",
+    "ping": "433ms",
+    "ip": "193.178.115.42",
+    "country": "Spain",
+    "countryCode": "ES",
+    "city": "Valencia",
+    "ISP": "GTHost"
+  },
+  {
+    "remark": "server24",
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@93.177.115.36:19999#Spain%20%F0%9F%87%AA%F0%9F%87%B8",
+    "ping": "435ms",
+    "ip": "193.178.115.33",
+    "country": "Spain",
+    "countryCode": "ES",
+    "city": "Valencia",
+    "ISP": "GTHost"
+  },
+  {
+    "remark": "server25",
     "link": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.179:8080#United%20Kingdom%20%F0%9F%87%AC%F0%9F%87%A7",
-    "ping": "481ms",
+    "ping": "441ms",
     "ip": "193.29.139.147",
     "country": "The Netherlands",
     "countryCode": "NL",
@@ -110,9 +250,9 @@
     "ISP": "Greenhost BV"
   },
   {
-    "remark": "server12",
+    "remark": "server26",
     "link": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443#United%20Kingdom%20%F0%9F%87%AC%F0%9F%87%A7",
-    "ping": "494ms",
+    "ping": "443ms",
     "ip": "193.29.139.221",
     "country": "The Netherlands",
     "countryCode": "NL",
@@ -120,150 +260,10 @@
     "ISP": "Greenhost BV"
   },
   {
-    "remark": "server13",
-    "link": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.198:8080#United%20Kingdom%20%F0%9F%87%AC%F0%9F%87%A7",
-    "ping": "496ms",
-    "ip": "193.29.139.184",
-    "country": "The Netherlands",
-    "countryCode": "NL",
-    "city": "Amsterdam",
-    "ISP": "Greenhost BV"
-  },
-  {
-    "remark": "server14",
-    "link": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.186:8080#United%20Kingdom%20%F0%9F%87%AC%F0%9F%87%A7",
-    "ping": "502ms",
-    "ip": "193.29.139.152",
-    "country": "The Netherlands",
-    "countryCode": "NL",
-    "city": "Amsterdam",
-    "ISP": "Greenhost BV"
-  },
-  {
-    "remark": "server15",
-    "link": "ss://aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=@185.164.175.81:19999#Ukraine%20%F0%9F%87%BA%F0%9F%87%A6",
-    "ping": "529ms",
-    "ip": "185.162.118.6",
-    "country": "Italy",
-    "countryCode": "IT",
-    "city": "Milan",
-    "ISP": "Datacamp Limited"
-  },
-  {
-    "remark": "server16",
-    "link": "ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg%3D%3D@84.247.155.196:80#Japan%20%F0%9F%87%AF%F0%9F%87%B5",
-    "ping": "558ms",
-    "ip": "84.247.155.196",
-    "country": "Japan",
-    "countryCode": "JP",
-    "city": "Tokyo",
-    "ISP": "Contabo GmbH"
-  },
-  {
-    "remark": "server17",
-    "link": "vless://1faf34a0-4182-73c4-9db7-545d5ed49723@88.216.190.245:443?security=reality&pbk=gCKnSh8NVHxZ9G1H6yJk2V8c1PgsKe69JM1kT9l0GlQ&fp=chrome&flow=xtls-rprx-vision&sni=usw.org&sid=3c49#Germany%20%F0%9F%87%A9%F0%9F%87%AA",
-    "ping": "563ms",
-    "ip": "185.191.118.132",
-    "country": "Germany",
-    "countryCode": "DE",
-    "city": "Frankfurt am Main",
-    "ISP": "UAB Cherry Servers"
-  },
-  {
-    "remark": "server18",
-    "link": "vmess://eyJhZGQiOiIxNDkuODguMjMuMjA3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjE4MDAwIiwicHMiOiJTaW5nYXBvcmUgXHVkODNjXHVkZGY4XHVkODNjXHVkZGVjIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ",
-    "ping": "574ms",
-    "ip": "149.88.23.207",
-    "country": "Singapore",
-    "countryCode": "SG",
-    "city": "Singapore",
-    "ISP": "Datacamp Limited"
-  },
-  {
-    "remark": "server19",
-    "link": "ss://aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=@79.127.184.75:19999#Switzerland%20%F0%9F%87%A8%F0%9F%87%AD",
-    "ping": "622ms",
-    "ip": "79.127.184.75",
-    "country": "Switzerland",
-    "countryCode": "CH",
-    "city": "Zurich",
-    "ISP": "Datacamp Limited"
-  },
-  {
-    "remark": "server20",
-    "link": "vless://301d514e-4aa0-47b0-ba44-a0cb891cd52f@2.59.183.167:443?encryption=none&pbk=OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4&security=reality&sid=a1b2c3d4&sni=www.samsung.com&type=tcp#The%20Netherlands%20%F0%9F%87%B3%F0%9F%87%B1",
-    "ping": "650ms",
-    "ip": "2.59.183.167",
-    "country": "The Netherlands",
-    "countryCode": "NL",
-    "city": "Meppel",
-    "ISP": "Serva ONE LTD"
-  },
-  {
-    "remark": "server21",
-    "link": "vless://188d6799-e350-489d-929a-9a598fdf187f@151.241.173.174:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=z2iQILvRZy1tKmZcpgxDIl8re0M6NikdeJxyGEdUTAU&security=reality&sid=e868a1491c7bbafe&sni=www.apple.com&type=tcp#Germany%20%F0%9F%87%A9%F0%9F%87%AA",
-    "ping": "672ms",
-    "ip": "151.241.173.174",
-    "country": "Germany",
-    "countryCode": "DE",
-    "city": "Düsseldorf",
-    "ISP": "Serva ONE LTD"
-  },
-  {
-    "remark": "server22",
-    "link": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@145.79.177.201:8388#Germany%20%F0%9F%87%A9%F0%9F%87%AA",
-    "ping": "683ms",
-    "ip": "145.79.177.201",
-    "country": "Germany",
-    "countryCode": "DE",
-    "city": "Frankfurt am Main",
-    "ISP": "Wedeploy SAS"
-  },
-  {
-    "remark": "server23",
-    "link": "vless://04812b68-47ad-48ee-b96d-ab9127679634@147.45.61.144:443?security=reality&encryption=none&pbk=tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=s2.frenchymyrsep.click&sid=b725584749527b07#The%20Netherlands%20%F0%9F%87%B3%F0%9F%87%B1",
-    "ping": "718ms",
-    "ip": "147.45.61.144",
-    "country": "The Netherlands",
-    "countryCode": "NL",
-    "city": "Amsterdam",
-    "ISP": "Digital Hosting Provider LLC"
-  },
-  {
-    "remark": "server24",
-    "link": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.168:8080#The%20Netherlands%20%F0%9F%87%B3%F0%9F%87%B1",
-    "ping": "823ms",
-    "ip": "193.29.139.168",
-    "country": "The Netherlands",
-    "countryCode": "NL",
-    "city": "Amsterdam",
-    "ISP": "Greenhost BV"
-  },
-  {
-    "remark": "server25",
-    "link": "vless://08e8f802-15b1-4874-8ed5-724a869a359e@163.128.99.186:443?security=reality&encryption=none&pbk=PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=52cec7b7cc6880ad#Singapore%20%F0%9F%87%B8%F0%9F%87%AC",
-    "ping": "829ms",
-    "ip": "163.128.99.186",
-    "country": "Singapore",
-    "countryCode": "SG",
-    "city": "Singapore",
-    "ISP": "Cyberjet PTE LTD"
-  },
-  {
-    "remark": "server26",
-    "link": "ss://chacha20-ietf-poly1305:4a2rfixophdjffa8KVA4Aa@193.29.139.234:8080#The%20Netherlands%20%F0%9F%87%B3%F0%9F%87%B1",
-    "ping": "844ms",
-    "ip": "193.29.139.234",
-    "country": "The Netherlands",
-    "countryCode": "NL",
-    "city": "Amsterdam",
-    "ISP": "Greenhost BV"
-  },
-  {
     "remark": "server27",
-    "link": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YTJyZml4b3BoZGpmZmE4S1ZBNEFh@193.29.139.234:8080?type=tcp&headerType=none#The%20Netherlands%20%F0%9F%87%B3%F0%9F%87%B1",
-    "ping": "870ms",
-    "ip": "193.29.139.234",
+    "link": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.218:8080#United%20Kingdom%20%F0%9F%87%AC%F0%9F%87%A7",
+    "ping": "449ms",
+    "ip": "193.29.139.132",
     "country": "The Netherlands",
     "countryCode": "NL",
     "city": "Amsterdam",
@@ -271,49 +271,49 @@
   },
   {
     "remark": "server28",
-    "link": "vless://11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf@5.231.240.131:2087?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4&security=reality&sid=9f3c71a2b8d4e5f6&sni=storage.yandex.ru&type=tcp#Germany%20%F0%9F%87%A9%F0%9F%87%AA",
-    "ping": "899ms",
-    "ip": "5.231.240.131",
-    "country": "The Netherlands",
-    "countryCode": "NL",
-    "city": "Amsterdam",
-    "ISP": "NUXOA GmbH"
+    "link": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@145.79.177.201:8388#Germany%20%F0%9F%87%A9%F0%9F%87%AA",
+    "ping": "450ms",
+    "ip": "145.79.177.201",
+    "country": "Germany",
+    "countryCode": "DE",
+    "city": "Frankfurt am Main",
+    "ISP": "Wedeploy SAS"
   },
   {
     "remark": "server29",
-    "link": "ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.79.49.116:8882#Canada%20%F0%9F%87%A8%F0%9F%87%A6",
-    "ping": "954ms",
-    "ip": "51.79.49.116",
-    "country": "Canada",
-    "countryCode": "CA",
-    "city": "Montreal",
-    "ISP": "OVH SAS"
+    "link": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.198:8080#United%20Kingdom%20%F0%9F%87%AC%F0%9F%87%A7",
+    "ping": "452ms",
+    "ip": "193.29.139.184",
+    "country": "The Netherlands",
+    "countryCode": "NL",
+    "city": "Amsterdam",
+    "ISP": "Greenhost BV"
   },
   {
     "remark": "server30",
-    "link": "vless://3950b45e-740d-4dca-ac95-505ec8534592@45.90.59.15:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=19253fae84102271&pbk=P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY#Switzerland%20%F0%9F%87%A8%F0%9F%87%AD",
-    "ping": "1101ms",
-    "ip": "45.90.59.15",
-    "country": "Switzerland",
-    "countryCode": "CH",
-    "city": "Geneva",
-    "ISP": "Route 95 LLC"
+    "link": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.176:8080#United%20Kingdom%20%F0%9F%87%AC%F0%9F%87%A7",
+    "ping": "459ms",
+    "ip": "193.29.139.212",
+    "country": "The Netherlands",
+    "countryCode": "NL",
+    "city": "Amsterdam",
+    "ISP": "Greenhost BV"
   },
   {
     "remark": "server31",
-    "link": "vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@84.75.64.115:443?security=reality&encryption=none&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&headerType=none&fp=chrome&type=tcp&sni=55661dt.nl9.hopnode.icu&sid=e1fe01eaac657173#The%20Netherlands%20%F0%9F%87%B3%F0%9F%87%B1",
-    "ping": "1161ms",
-    "ip": "164.37.224.239",
-    "country": "The Netherlands",
-    "countryCode": "NL",
-    "city": "Kerkrade",
-    "ISP": "H1cloud LTD"
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.47.142.9:19999#Croatia%20%F0%9F%87%AD%F0%9F%87%B7",
+    "ping": "461ms",
+    "ip": "82.47.142.133",
+    "country": "Croatia",
+    "countryCode": "HR",
+    "city": "Zagreb",
+    "ISP": "Datacamp Limited"
   },
   {
     "remark": "server32",
-    "link": "ss://chacha20-ietf-poly1305:oZIoA69Q8yhcQV8ka3Pa3A@82.38.31.62:8080#United%20Kingdom%20%F0%9F%87%AC%F0%9F%87%A7",
-    "ping": "1302ms",
-    "ip": "193.29.139.202",
+    "link": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080#United%20Kingdom%20%F0%9F%87%AC%F0%9F%87%A7",
+    "ping": "464ms",
+    "ip": "193.29.139.171",
     "country": "The Netherlands",
     "countryCode": "NL",
     "city": "Amsterdam",
@@ -321,38 +321,138 @@
   },
   {
     "remark": "server33",
-    "link": "vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?security=reality&encryption=none&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=e148f71a25c7f167#Singapore%20%F0%9F%87%B8%F0%9F%87%AC",
-    "ping": "1479ms",
-    "ip": "66.90.116.78",
-    "country": "Singapore",
-    "countryCode": "SG",
-    "city": "Singapore",
-    "ISP": "FDCservers.net"
+    "link": "ss://aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=@82.110.60.9:19999#United%20Kingdom%20%F0%9F%87%AC%F0%9F%87%A7",
+    "ping": "471ms",
+    "ip": "51.241.209.6",
+    "country": "Austria",
+    "countryCode": "AT",
+    "city": "Vienna",
+    "ISP": "Datacamp Limited"
   },
   {
     "remark": "server34",
-    "link": "vless://0f82d566-1273-43c5-a73c-229997b3b4b0@213.199.57.127:2087?security=reality&encryption=none&pbk=Y8U3PhV0K8jT4PBHq-rhCA4eUtOXa1CNB9waCvZbZSc&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=blog.api.www.cloudflare.com&sid=42#France%20%F0%9F%87%AB%F0%9F%87%B7",
-    "ping": "2243ms",
-    "ip": "2a02:c207:2315:4973::1",
-    "country": "France",
-    "countryCode": "FR",
-    "city": "Lauterbourg",
-    "ISP": "Contabo GmbH"
+    "link": "ss://aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=@79.127.184.75:19999#Switzerland%20%F0%9F%87%A8%F0%9F%87%AD",
+    "ping": "475ms",
+    "ip": "79.127.184.75",
+    "country": "Switzerland",
+    "countryCode": "CH",
+    "city": "Zurich",
+    "ISP": "Datacamp Limited"
   },
   {
     "remark": "server35",
-    "link": "vless://1b4b11d5-4c2d-4533-9a55-636757cdee94@195.211.98.43:443?security=reality&encryption=none&pbk=xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=9c56fddf237e8eaf#United%20States%20%F0%9F%87%BA%F0%9F%87%B8",
-    "ping": "3014ms",
-    "ip": "2a12:6fc1::2d9",
-    "country": "United States",
-    "countryCode": "US",
-    "city": "Chicago",
-    "ISP": "Route 95 LLC"
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.177.87.58:19999#Austria%20%F0%9F%87%A6%F0%9F%87%B9",
+    "ping": "475ms",
+    "ip": "95.177.87.58",
+    "country": "Austria",
+    "countryCode": "AT",
+    "city": "Vienna",
+    "ISP": "Datacamp Limited"
   },
   {
     "remark": "server36",
+    "link": "ss://aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=@185.164.175.81:19999#Ukraine%20%F0%9F%87%BA%F0%9F%87%A6",
+    "ping": "508ms",
+    "ip": "185.162.118.6",
+    "country": "Italy",
+    "countryCode": "IT",
+    "city": "Milan",
+    "ISP": "Datacamp Limited"
+  },
+  {
+    "remark": "server37",
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.40.166.9:19999#Argentina%20%F0%9F%87%A6%F0%9F%87%B7",
+    "ping": "517ms",
+    "ip": "89.40.166.133",
+    "country": "Argentina",
+    "countryCode": "AR",
+    "city": "Buenos Aires",
+    "ISP": "Datacamp Limited"
+  },
+  {
+    "remark": "server38",
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.40.166.18:19999#Argentina%20%F0%9F%87%A6%F0%9F%87%B7",
+    "ping": "517ms",
+    "ip": "89.40.166.142",
+    "country": "Argentina",
+    "countryCode": "AR",
+    "city": "Buenos Aires",
+    "ISP": "Datacamp Limited"
+  },
+  {
+    "remark": "server39",
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@84.20.4.84:19999#Poland%20%F0%9F%87%B5%F0%9F%87%B1",
+    "ping": "520ms",
+    "ip": "84.20.4.84",
+    "country": "Poland",
+    "countryCode": "PL",
+    "city": "Warsaw",
+    "ISP": "Datacamp Limited"
+  },
+  {
+    "remark": "server40",
+    "link": "vless://1faf34a0-4182-73c4-9db7-545d5ed49723@88.216.190.245:443?security=reality&pbk=gCKnSh8NVHxZ9G1H6yJk2V8c1PgsKe69JM1kT9l0GlQ&fp=chrome&flow=xtls-rprx-vision&sni=usw.org&sid=3c49#Germany%20%F0%9F%87%A9%F0%9F%87%AA",
+    "ping": "541ms",
+    "ip": "185.191.118.132",
+    "country": "Germany",
+    "countryCode": "DE",
+    "city": "Frankfurt am Main",
+    "ISP": "UAB Cherry Servers"
+  },
+  {
+    "remark": "server41",
+    "link": "vmess://eyJhZGQiOiIxNDkuODguMjMuMjA3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjE4MDAwIiwicHMiOiJTaW5nYXBvcmUgXHVkODNjXHVkZGY4XHVkODNjXHVkZGVjIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ",
+    "ping": "556ms",
+    "ip": "149.88.23.207",
+    "country": "Singapore",
+    "countryCode": "SG",
+    "city": "Singapore",
+    "ISP": "Datacamp Limited"
+  },
+  {
+    "remark": "server42",
+    "link": "vless://04d5da2f-71d7-4f44-b480-49ba500c86bb@185.126.67.72:443?flow=xtls-rprx-vision&security=reality&sni=de6.omgcloud.ru&fp=chrome&pbk=6P1dHRSoTDXBsWIRc-mBcdMokDBtjGPdMpV6IQCB6n0#Germany%20%F0%9F%87%A9%F0%9F%87%AA",
+    "ping": "595ms",
+    "ip": "185.126.67.24",
+    "country": "Germany",
+    "countryCode": "DE",
+    "city": "Frankfurt am Main",
+    "ISP": "Tabunscic Anatoli"
+  },
+  {
+    "remark": "server43",
+    "link": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-tr2190.shopingggg.ir:19999#T%C3%BCrkiye%20%F0%9F%87%B9%F0%9F%87%B7",
+    "ping": "681ms",
+    "ip": "168.222.66.133",
+    "country": "Türkiye",
+    "countryCode": "TR",
+    "city": "Istanbul",
+    "ISP": "Datacamp Limited"
+  },
+  {
+    "remark": "server44",
+    "link": "ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg%3D%3D@84.247.155.196:80#Japan%20%F0%9F%87%AF%F0%9F%87%B5",
+    "ping": "692ms",
+    "ip": "84.247.155.196",
+    "country": "Japan",
+    "countryCode": "JP",
+    "city": "Tokyo",
+    "ISP": "Contabo GmbH"
+  },
+  {
+    "remark": "server45",
+    "link": "vless://30015d0e-c436-427f-81a7-cf00eb383586@gormesabzi.jafarghasemiturkk.ir:8080?encryption=none&security=reality&sni=beta.www.cloudflare.com&fp=chrome&pbk=TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k&sid=02b5f434b264&spx=/e987e7586d6b091&type=tcp&headerType=none#Germany%20%F0%9F%87%A9%F0%9F%87%AA",
+    "ping": "743ms",
+    "ip": "188.40.20.154",
+    "country": "Germany",
+    "countryCode": "DE",
+    "city": "Falkenstein",
+    "ISP": "Hetzner Online GmbH"
+  },
+  {
+    "remark": "server46",
     "link": "vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&security=reality&sid=e6&sni=passport.yandex.ru&type=tcp#France%20%F0%9F%87%AB%F0%9F%87%B7",
-    "ping": "3473ms",
+    "ping": "749ms",
     "ip": "2a02:c207:2292:6156::1",
     "country": "France",
     "countryCode": "FR",
@@ -360,13 +460,53 @@
     "ISP": "Contabo GmbH"
   },
   {
-    "remark": "server37",
+    "remark": "server47",
+    "link": "vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@ww.fervian.ir:443?encryption=none&security=reality&sni=tgju.org&fp=chrome&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&sid=261c&type=tcp&headerType=none#Germany%20%F0%9F%87%A9%F0%9F%87%AA",
+    "ping": "755ms",
+    "ip": "2a14:7c0:1002:199f::",
+    "country": "Germany",
+    "countryCode": "DE",
+    "city": "Frankfurt am Main",
+    "ISP": "Tom Gewiese"
+  },
+  {
+    "remark": "server48",
     "link": "vless://3716f057-f2d3-4924-8998-7a5729af7304@81.90.17.116:777?encryption=none&security=reality&sni=it.nvidia.com&fp=chrome&pbk=gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU&sid=8a0cce76&type=grpc&mode=gun&authority=&serviceName=#Poland%20%F0%9F%87%B5%F0%9F%87%B1",
-    "ping": "4001ms",
+    "ping": "765ms",
     "ip": "81.90.17.116",
     "country": "Poland",
     "countryCode": "PL",
     "city": "Warsaw",
     "ISP": "Node Host Limited"
+  },
+  {
+    "remark": "server49",
+    "link": "vless://11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf@5.231.240.131:2087?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4&security=reality&sid=9f3c71a2b8d4e5f6&sni=storage.yandex.ru&type=tcp#Germany%20%F0%9F%87%A9%F0%9F%87%AA",
+    "ping": "793ms",
+    "ip": "5.231.240.131",
+    "country": "The Netherlands",
+    "countryCode": "NL",
+    "city": "Amsterdam",
+    "ISP": "NUXOA GmbH"
+  },
+  {
+    "remark": "server50",
+    "link": "vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=www.cloudflare.com&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&sid=1b430b2d#Finland%20%F0%9F%87%AB%F0%9F%87%AE",
+    "ping": "1704ms",
+    "ip": "77.83.247.149",
+    "country": "Finland",
+    "countryCode": "FI",
+    "city": "Helsinki",
+    "ISP": "Oy Crea Nova Hosting Solution Ltd"
+  },
+  {
+    "remark": "server51",
+    "link": "ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.85.185:8118#Canada%20%F0%9F%87%A8%F0%9F%87%A6",
+    "ping": "4824ms",
+    "ip": "51.79.85.185",
+    "country": "Canada",
+    "countryCode": "CA",
+    "city": "Beauharnois",
+    "ISP": "OVH SAS"
   }
 ]
