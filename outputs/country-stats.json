@@ -1,11 +1,16 @@
 {
-  "total": 60,
+  "total": 66,
   "countryLimit": 20,
   "countries": [
     {
       "country": "The Netherlands",
       "code": "NL",
-      "count": 17
+      "count": 12
+    },
+    {
+      "country": "Germany",
+      "code": "DE",
+      "count": 9
     },
     {
       "country": "United States",
@@ -15,21 +20,16 @@
     {
       "country": "Spain",
       "code": "ES",
-      "count": 5
-    },
-    {
-      "country": "France",
-      "code": "FR",
-      "count": 4
-    },
-    {
-      "country": "Germany",
-      "code": "DE",
       "count": 4
     },
     {
       "country": "Belgium",
       "code": "BE",
+      "count": 3
+    },
+    {
+      "country": "France",
+      "code": "FR",
       "count": 3
     },
     {
@@ -43,13 +43,33 @@
       "count": 2
     },
     {
-      "country": "Estonia",
-      "code": "EE",
+      "country": "Canada",
+      "code": "CA",
+      "count": 2
+    },
+    {
+      "country": "Poland",
+      "code": "PL",
+      "count": 2
+    },
+    {
+      "country": "Singapore",
+      "code": "SG",
+      "count": 2
+    },
+    {
+      "country": "United Kingdom",
+      "code": "GB",
       "count": 2
     },
     {
       "country": "Austria",
       "code": "AT",
+      "count": 1
+    },
+    {
+      "country": "Croatia",
+      "code": "HR",
       "count": 1
     },
     {
@@ -63,13 +83,13 @@
       "count": 1
     },
     {
-      "country": "Iceland",
-      "code": "IS",
+      "country": "Estonia",
+      "code": "EE",
       "count": 1
     },
     {
-      "country": "Ireland",
-      "code": "IE",
+      "country": "Iceland",
+      "code": "IS",
       "count": 1
     },
     {
@@ -88,23 +108,28 @@
       "count": 1
     },
     {
-      "country": "Poland",
-      "code": "PL",
+      "country": "Norway",
+      "code": "NO",
       "count": 1
     },
     {
-      "country": "Singapore",
-      "code": "SG",
+      "country": "Romania",
+      "code": "RO",
+      "count": 1
+    },
+    {
+      "country": "Sri Lanka",
+      "code": "LK",
+      "count": 1
+    },
+    {
+      "country": "Sweden",
+      "code": "SE",
       "count": 1
     },
     {
       "country": "Türkiye",
       "code": "TR",
-      "count": 1
-    },
-    {
-      "country": "United Arab Emirates",
-      "code": "AE",
       "count": 1
     }
   ]
