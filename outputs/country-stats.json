@@ -1,5 +1,5 @@
 {
-  "total": 626,
+  "total": 620,
   "countryLimit": 20,
   "countries": [
     {
@@ -108,19 +108,19 @@
       "count": 13
     },
     {
-      "country": "Latvia",
-      "code": "LV",
-      "count": 12
-    },
-    {
       "country": "Norway",
       "code": "NO",
       "count": 12
     },
     {
+      "country": "Latvia",
+      "code": "LV",
+      "count": 11
+    },
+    {
       "country": "Türkiye",
       "code": "TR",
-      "count": 12
+      "count": 11
     },
     {
       "country": "Bulgaria",
@@ -218,11 +218,6 @@
       "count": 5
     },
     {
-      "country": "Russia",
-      "code": "RU",
-      "count": 5
-    },
-    {
       "country": "Serbia",
       "code": "RS",
       "count": 5
@@ -258,13 +253,13 @@
       "count": 4
     },
     {
-      "country": "Malaysia",
-      "code": "MY",
-      "count": 3
+      "country": "Russia",
+      "code": "RU",
+      "count": 4
     },
     {
-      "country": "Nigeria",
-      "code": "NG",
+      "country": "Malaysia",
+      "code": "MY",
       "count": 3
     },
     {
