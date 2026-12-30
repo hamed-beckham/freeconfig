@@ -19,7 +19,7 @@ env:
   COUNTRY_STATS_JSON: outputs/country-stats.json
   OUTPUT_TXT: outputs/working-configs.txt
   COUNTRY_LIMIT: "20"
-  THREADS: "50"
+  THREADS: "200"
   MAX_DELAY_MS: "5000"
   TIMEOUT_MS: "5000"
   RETRIES: "1"
