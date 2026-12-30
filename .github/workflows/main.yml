@@ -14,12 +14,12 @@ concurrency:
 
 env:
   CONFIG_URLS: |
-    https://raw.githubusercontent.com/v2rayCrow/Sub-Link-Output/refs/heads/main/all.txt
+    https://raw.githubusercontent.com/10Dream/sub-mod/refs/heads/main/sub/normal/0xRadikal-Free-v2ray-fast.txt
   OUTPUT_JSON: outputs/working-configs.json
   COUNTRY_STATS_JSON: outputs/country-stats.json
   OUTPUT_TXT: outputs/working-configs.txt
   COUNTRY_LIMIT: "20"
-  THREADS: "50"
+  THREADS: "100"
   MAX_DELAY_MS: "5000"
   TIMEOUT_MS: "5000"
   RETRIES: "1"
@@ -124,9 +124,11 @@ jobs:
       - name: Build JSON output
         run: |
           python3 <<'PY'
+          import base64
           import csv
           import json
           import time
+          import urllib.parse
           import urllib.request
           from collections import Counter, defaultdict
           from pathlib import Path
@@ -136,6 +138,33 @@ jobs:
           stats_path = Path("${{ env.COUNTRY_STATS_JSON }}")
           txt_path = Path("${{ env.OUTPUT_TXT }}")
           rows = []
+
+          def country_remark(country, code):
+              code = (code or "").strip().upper()
+              if len(code) == 2 and code.isascii() and code.isalpha():
+                  flag = "".join(chr(0x1F1E6 + ord(char) - ord("A")) for char in code)
+              else:
+                  flag = "\U0001F3F3\uFE0F"
+              return f"{flag} {country or code or 'Unknown'}"
+
+          def set_remark(link, remark):
+              base = link.split("#", 1)[0]
+              if base.startswith("vmess://"):
+                  # Standard vmess links keep the remark in the "ps" field of base64 JSON.
+                  payload = base[len("vmess://"):].strip().rstrip("=")
+                  payload = payload.replace("-", "+").replace("_", "/")
+                  payload += "=" * (-len(payload) % 4)
+                  try:
+                      config = json.loads(base64.b64decode(payload).decode("utf-8", errors="replace"))
+                  except ValueError:
+                      config = None
+                  if isinstance(config, dict):
+                      config["ps"] = remark
+                      encoded = json.dumps(config, ensure_ascii=False).encode("utf-8")
+                      return "vmess://" + base64.b64encode(encoded).decode("ascii")
+              # Every other link type keeps the remark after "#".
+              return f"{base}#{urllib.parse.quote(remark, safe='')}"
+
 
           with open("raw-results.csv", newline="", encoding="utf-8") as handle:
               for row in csv.DictReader(handle):
@@ -189,15 +218,21 @@ jobs:
           candidates.sort(key=lambda item: int(item["ping"].removesuffix("ms")))
 
           output = []
+          seen_links = set()
           country_counts = defaultdict(int)
           for item in candidates:
               country_key = item["country"] or item["_countryCode"] or "Unknown"
               if country_counts[country_key] >= country_limit:
                   continue
+              remark = country_remark(item["country"], item["_countryCode"])
+              link = set_remark(item["link"], remark)
+              if link in seen_links:
+                  continue
+              seen_links.add(link)
               country_counts[country_key] += 1
               output.append({
-                  "remark": f"server{len(output) + 1}",
-                  "link": item["link"],
+                  "remark": remark,
+                  "link": link,
                   "ping": item["ping"],
                   "ip": item["ip"],
                   "country": item["country"],
@@ -281,5 +316,15 @@ jobs:
             echo "No JSON changes to commit"
           else
             git commit -m "Update working V2Ray configs"
-            git push
+            for attempt in 1 2 3 4 5; do
+              if git push origin "HEAD:$GITHUB_REF_NAME"; then
+                exit 0
+              fi
+              echo "Push attempt $attempt failed, syncing with remote"
+              # During a rebase, "theirs" means the results from this run.
+              git pull --rebase -X theirs origin "$GITHUB_REF_NAME"
+              sleep 2
+            done
+            echo "::error::Could not push after 5 attempts"
+            exit 1
           fi
