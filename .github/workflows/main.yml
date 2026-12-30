@@ -19,7 +19,7 @@ env:
   COUNTRY_STATS_JSON: outputs/country-stats.json
   OUTPUT_TXT: outputs/working-configs.txt
   COUNTRY_LIMIT: "20"
-  THREADS: "100"
+  THREADS: "50"
   MAX_DELAY_MS: "5000"
   TIMEOUT_MS: "5000"
   RETRIES: "1"
@@ -298,6 +298,47 @@ jobs:
           PY
           } >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Update README country table
+        run: |
+          python3 <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          start = "<!-- COUNTRY-STATS:START -->"
+          end = "<!-- COUNTRY-STATS:END -->"
+
+          stats = json.loads(Path(os.environ["COUNTRY_STATS_JSON"]).read_text(encoding="utf-8"))
+
+          def flag(code):
+              code = (code or "").upper()
+              if len(code) == 2 and code.isascii() and code.isalpha():
+                  return "".join(chr(0x1F1E6 + ord(char) - ord("A")) for char in code)
+              return "\U0001F3F3\uFE0F"
+
+          lines = [
+              start,
+              "## V2Ray configs by country",
+              "",
+              "| Country | Configs |",
+              "| --- | ---: |",
+          ]
+          for item in stats["countries"]:
+              lines.append(f"| {flag(item['code'])} {item['country']} | {item['count']} |")
+          lines += [f"| **Total** | **{stats['total']}** |", end]
+          table = "\n".join(lines)
+
+          # Only the text between the markers is replaced.
+          readme = Path("README.md")
+          text = readme.read_text(encoding="utf-8") if readme.exists() else ""
+          if start in text and end in text.split(start, 1)[1]:
+              before, rest = text.split(start, 1)
+              text = before + table + rest.split(end, 1)[1]
+          else:
+              text = (text.rstrip() + "\n\n" + table + "\n").lstrip()
+          readme.write_text(text, encoding="utf-8")
+          PY
+
       - name: Upload JSON artifact
         uses: actions/upload-artifact@v4
         with:
@@ -311,9 +352,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add outputs/working-configs.json outputs/country-stats.json outputs/working-configs.txt
+          git add outputs/working-configs.json outputs/country-stats.json outputs/working-configs.txt README.md
           if git diff --cached --quiet; then
-            echo "No JSON changes to commit"
+            echo "No changes to commit"
           else
             git commit -m "Update working V2Ray configs"
             for attempt in 1 2 3 4 5; do
