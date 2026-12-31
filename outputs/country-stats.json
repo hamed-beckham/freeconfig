@@ -1,5 +1,5 @@
 {
-  "total": 653,
+  "total": 638,
   "countryLimit": 20,
   "countries": [
     {
@@ -58,11 +58,6 @@
       "count": 20
     },
     {
-      "country": "South Korea",
-      "code": "KR",
-      "count": 20
-    },
-    {
       "country": "Spain",
       "code": "ES",
       "count": 20
@@ -95,16 +90,11 @@
     {
       "country": "Singapore",
       "code": "SG",
-      "count": 18
+      "count": 16
     },
     {
-      "country": "Hong Kong",
-      "code": "HK",
-      "count": 17
-    },
-    {
-      "country": "Estonia",
-      "code": "EE",
+      "country": "South Korea",
+      "code": "KR",
       "count": 15
     },
     {
@@ -113,13 +103,23 @@
       "count": 14
     },
     {
-      "country": "Norway",
-      "code": "NO",
-      "count": 12
+      "country": "Estonia",
+      "code": "EE",
+      "count": 13
     },
     {
-      "country": "Latvia",
-      "code": "LV",
+      "country": "Hong Kong",
+      "code": "HK",
+      "count": 13
+    },
+    {
+      "country": "Norway",
+      "code": "NO",
+      "count": 13
+    },
+    {
+      "country": "Taiwan",
+      "code": "TW",
       "count": 11
     },
     {
@@ -138,23 +138,33 @@
       "count": 9
     },
     {
-      "country": "Luxembourg",
-      "code": "LU",
+      "country": "Latvia",
+      "code": "LV",
       "count": 9
     },
     {
-      "country": "Moldova",
-      "code": "MD",
-      "count": 8
+      "country": "Portugal",
+      "code": "PT",
+      "count": 9
     },
     {
       "country": "Romania",
       "code": "RO",
+      "count": 9
+    },
+    {
+      "country": "Lithuania",
+      "code": "LT",
       "count": 8
     },
     {
-      "country": "Taiwan",
-      "code": "TW",
+      "country": "Luxembourg",
+      "code": "LU",
+      "count": 8
+    },
+    {
+      "country": "Moldova",
+      "code": "MD",
       "count": 8
     },
     {
@@ -163,18 +173,8 @@
       "count": 7
     },
     {
-      "country": "India",
-      "code": "IN",
-      "count": 7
-    },
-    {
-      "country": "Lithuania",
-      "code": "LT",
-      "count": 7
-    },
-    {
-      "country": "Slovakia",
-      "code": "SK",
+      "country": "Russia",
+      "code": "RU",
       "count": 7
     },
     {
@@ -188,6 +188,11 @@
       "count": 7
     },
     {
+      "country": "Türkiye",
+      "code": "TR",
+      "count": 7
+    },
+    {
       "country": "Colombia",
       "code": "CO",
       "count": 6
@@ -198,23 +203,23 @@
       "count": 6
     },
     {
-      "country": "Denmark",
-      "code": "DK",
+      "country": "Serbia",
+      "code": "RS",
       "count": 6
     },
     {
-      "country": "Sri Lanka",
-      "code": "LK",
-      "count": 6
-    },
-    {
-      "country": "Türkiye",
-      "code": "TR",
+      "country": "Slovakia",
+      "code": "SK",
       "count": 6
     },
     {
       "country": "Argentina",
       "code": "AR",
+      "count": 5
+    },
+    {
+      "country": "Denmark",
+      "code": "DK",
       "count": 5
     },
     {
@@ -228,23 +233,8 @@
       "count": 5
     },
     {
-      "country": "Nepal",
-      "code": "NP",
-      "count": 5
-    },
-    {
       "country": "Peru",
       "code": "PE",
-      "count": 5
-    },
-    {
-      "country": "Portugal",
-      "code": "PT",
-      "count": 5
-    },
-    {
-      "country": "Serbia",
-      "code": "RS",
       "count": 5
     },
     {
@@ -263,8 +253,8 @@
       "count": 4
     },
     {
-      "country": "Russia",
-      "code": "RU",
+      "country": "Netherlands",
+      "code": "NL",
       "count": 4
     },
     {
@@ -273,23 +263,13 @@
       "count": 3
     },
     {
-      "country": "Cambodia",
-      "code": "KH",
-      "count": 3
-    },
-    {
-      "country": "Indonesia",
-      "code": "ID",
-      "count": 3
-    },
-    {
       "country": "Malaysia",
       "code": "MY",
       "count": 3
     },
     {
-      "country": "Netherlands",
-      "code": "NL",
+      "country": "Nigeria",
+      "code": "NG",
       "count": 3
     },
     {
@@ -298,13 +278,38 @@
       "count": 2
     },
     {
+      "country": "India",
+      "code": "IN",
+      "count": 2
+    },
+    {
+      "country": "Nepal",
+      "code": "NP",
+      "count": 2
+    },
+    {
       "country": "Philippines",
       "code": "PH",
       "count": 2
     },
     {
+      "country": "United Arab Emirates",
+      "code": "AE",
+      "count": 2
+    },
+    {
+      "country": "Cambodia",
+      "code": "KH",
+      "count": 1
+    },
+    {
       "country": "Chile",
       "code": "CL",
+      "count": 1
+    },
+    {
+      "country": "Indonesia",
+      "code": "ID",
       "count": 1
     },
     {
@@ -313,8 +318,8 @@
       "count": 1
     },
     {
-      "country": "United Arab Emirates",
-      "code": "AE",
+      "country": "Sri Lanka",
+      "code": "LK",
       "count": 1
     }
   ]
