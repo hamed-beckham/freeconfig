@@ -12,59 +12,64 @@
 | 🇫🇮 Finland | 20 |
 | 🇫🇷 France | 20 |
 | 🇩🇪 Germany | 20 |
+| 🇭🇰 Hong Kong | 20 |
 | 🇮🇹 Italy | 20 |
 | 🇯🇵 Japan | 20 |
 | 🇲🇽 Mexico | 20 |
 | 🇵🇱 Poland | 20 |
+| 🇸🇬 Singapore | 20 |
+| 🇰🇷 South Korea | 20 |
 | 🇪🇸 Spain | 20 |
 | 🇸🇪 Sweden | 20 |
 | 🇨🇭 Switzerland | 20 |
 | 🇳🇱 The Netherlands | 20 |
 | 🇬🇧 United Kingdom | 20 |
 | 🇺🇸 United States | 20 |
-| 🇪🇪 Estonia | 16 |
-| 🇸🇬 Singapore | 15 |
-| 🇮🇪 Ireland | 14 |
-| 🇭🇰 Hong Kong | 13 |
+| 🇮🇪 Ireland | 15 |
+| 🇪🇪 Estonia | 14 |
+| 🇱🇻 Latvia | 12 |
 | 🇳🇴 Norway | 12 |
-| 🇱🇻 Latvia | 10 |
-| 🇵🇹 Portugal | 10 |
+| 🇷🇴 Romania | 10 |
+| 🇹🇼 Taiwan | 10 |
 | 🇧🇬 Bulgaria | 9 |
+| 🇮🇸 Iceland | 9 |
 | 🇮🇱 Israel | 9 |
-| 🇷🇴 Romania | 9 |
-| 🇮🇸 Iceland | 8 |
 | 🇱🇺 Luxembourg | 8 |
 | 🇲🇩 Moldova | 8 |
-| 🇹🇼 Taiwan | 8 |
+| 🇹🇯 Tajikistan | 8 |
 | 🇭🇷 Croatia | 7 |
 | 🇪🇬 Egypt | 7 |
 | 🇱🇹 Lithuania | 7 |
 | 🇸🇰 Slovakia | 7 |
 | 🇹🇲 Turkmenistan | 7 |
 | 🇹🇷 Türkiye | 7 |
-| 🇺🇦 Ukraine | 7 |
+| 🇨🇴 Colombia | 6 |
+| 🇩🇰 Denmark | 6 |
 | 🇬🇷 Greece | 6 |
-| 🇷🇸 Serbia | 6 |
-| 🇹🇯 Tajikistan | 6 |
 | 🇦🇷 Argentina | 5 |
-| 🇨🇴 Colombia | 5 |
-| 🇩🇰 Denmark | 5 |
 | 🇭🇺 Hungary | 5 |
+| 🇳🇱 Netherlands | 5 |
 | 🇵🇪 Peru | 5 |
-| 🇰🇷 South Korea | 5 |
+| 🇵🇹 Portugal | 5 |
+| 🇷🇸 Serbia | 5 |
+| 🇺🇦 Ukraine | 5 |
 | 🇨🇿 Czechia | 4 |
 | 🇰🇿 Kazakhstan | 4 |
-| 🇷🇺 Russia | 4 |
-| 🇲🇾 Malaysia | 3 |
-| 🇳🇱 Netherlands | 3 |
-| 🇦🇪 United Arab Emirates | 3 |
-| 🇦🇺 Australia | 2 |
+| 🇲🇾 Malaysia | 4 |
+| 🇦🇱 Albania | 3 |
+| 🇦🇺 Australia | 3 |
+| 🇵🇭 Philippines | 3 |
+| 🇷🇺 Russia | 3 |
 | 🇰🇭 Cambodia | 2 |
 | 🇳🇵 Nepal | 2 |
-| 🇵🇭 Philippines | 2 |
-| 🇦🇱 Albania | 1 |
+| 🇳🇬 Nigeria | 2 |
+| 🇦🇪 United Arab Emirates | 2 |
 | 🇨🇱 Chile | 1 |
+| 🇮🇳 India | 1 |
 | 🇮🇩 Indonesia | 1 |
+| 🇲🇪 Montenegro | 1 |
+| 🇸🇦 Saudi Arabia | 1 |
 | 🇱🇰 Sri Lanka | 1 |
-| **Total** | **619** |
+| 🇻🇳 Vietnam | 1 |
+| **Total** | **658** |
 <!-- COUNTRY-STATS:END -->
